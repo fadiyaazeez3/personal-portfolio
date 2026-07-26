@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Essential for responsiveness — do not remove -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Fadiya Azeez — Web Developer</title>
+
+  <!-- ===== SEO & SOCIAL SHARING (Feature 15) ===== -->
+  <meta name="description" content="Portfolio of Fadiya Azeez — web developer building responsive, modern websites.">
+  <meta property="og:title" content="Fadiya Azeez — Web Developer">
+  <meta property="og:description" content="Check out my projects and get in touch.">
+  <meta property="og:image" content="images/preview.jpg">
+  <meta property="og:type" content="website">
+
+  <!-- ===== FAVICON (Feature 2) — add your own images/favicon.png ===== -->
+  <link rel="icon" type="image/png" href="images/favicon.png">
+
+  <!-- ===== FONTS + ICONS (Feature 1) ===== -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- ===== YOUR STYLES ===== -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== PRELOADER (Feature 3) ===== -->
+  <div class="preloader" id="preloader">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- ===== SCROLL PROGRESS BAR (Feature 4) ===== -->
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <a href="#home" class="logo">Fadiya Azeez</a>
+
+    <nav class="nav-links" id="navLinks">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+
+  <a href="file/Fadiya_Resume.pdf" download class="nav-resume">
+      Resume
+  </a>
+</nav>
+
+    <div class="nav-actions">
+      <!-- Dark mode toggle (Feature 11) -->
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+      <!-- Hamburger (mobile only) -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <p class="hero-eyebrow">
+            👋 Hello, I'm
+        </p>
+
+        <h1>
+            Fadiya <span class="highlight">Azeez</span>
+        </h1>
+
+        <h2 class="hero-role">
+            Integrated M.Sc. Computer Science
+            <br>
+            <span>(Artificial Intelligence & Machine Learning)</span>
+        </h2>
+
+        <p class="hero-description">
+            I enjoy exploring emerging technologies and learning by building practical AI, Machine Learning, Web Development, and Data Analytics projects. Every project helps me deepen my understanding while creating solutions for real-world problems.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#projects" class="btn">
+                <i class="fa-solid fa-rocket"></i>
+                View Projects
+            </a>
+
+            <a href="files/Fadiya_Resume.pdf"
+   class="btn btn-outline"
+   download="Fadiya_Azeez_Resume.pdf"
+   aria-label="Download Fadiya Azeez Resume">
+    <i class="fa-solid fa-download"></i>
+    Download Resume
+</a>
+
+        </div>
+
+        <div class="hero-tech">
+
+            <span><i class="fa-brands fa-python"></i> Python </span>
+
+            <span><i class="fa-solid fa-brain"></i> AI / ML </span>
+
+            <span><i class="fa-brands fa-html5"></i> HTML </span>
+
+            <span><i class="fa-brands fa-css3-alt"></i> CSS </span>
+
+            <span><i class="fa-brands fa-js"></i> JavaScript </span>
+
+            <span><i class="fa-solid fa-chart-column"></i> Power BI </span>
+
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+
+        <div class="hero-glow"></div>
+
+        <img
+            src="images/profile.png"
+            alt="Fadiya Azeez">
+
+    </div>
+
+    <a href="#about" class="scroll-down">
+        <i class="fa-solid fa-angles-down"></i>
+    </a>
+
+</section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about reveal" id="about">
+
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-content">
+
+        <div class="about-left">
+            <img src="images/profile.png"
+                 alt="Fadiya Azeez"
+                 class="about-img">
+
+            <div class="experience-card">
+                <h3>2+</h3>
+                <p>Years of Learning & Building Projects</p>
+            </div>
+        </div>
+
+        <div class="about-right">
+
+            <h3>Passionate About AI & Modern Technology</h3>
+
+            <p>
+                I am an Integrated M.Sc. Computer Science
+                (Artificial Intelligence & Machine Learning)
+                student with a strong interest in developing
+                intelligent applications and modern web
+                experiences.
+            </p>
+
+            <p>
+                I continuously explore Artificial Intelligence,
+                Machine Learning, Web Development and Data
+                Analytics by learning new tools while building
+                practical projects that solve real-world problems.
+            </p>
+
+            <div class="about-details">
+
+                <div class="detail-item">
+                    <strong>🎓 Education</strong>
+                    <span>Integrated M.Sc. Computer Science (AI & ML)</span>
+                </div>
+
+                <div class="detail-item">
+                    <strong>💻 Interests</strong>
+                    <span>AI, ML, Web and App Development, Data Analytics</span>
+                </div>
+
+                <div class="detail-item">
+                    <strong>📍 Location</strong>
+                    <span>Kodungallur, Thrissur, Kerala, India</span>
+                </div>
+
+                <div class="detail-item">
+                    <strong>🚀 Goal</strong>
+                    <span>AI Engineer & Full Stack Developer</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+  <!-- ===== STATS (Feature 9) ===== -->
+  <section class="stats" id="stats">
+    <div class="stat">
+    <h3 class="count" data-target="3">0</h3>
+    <p>Projects Completed</p>
+</div>
+
+<div class="stat">
+    <h3 class="count" data-target="10">0</h3>
+    <p>Technologies Learned</p>
+</div>
+
+<div class="stat">
+    <h3 class="count" data-target="5">0</h3>
+    <p>Certifications</p>
+</div>
+  </section>
+
+  <!-- ===== SKILLS (Feature 8 — animated bars) ===== -->
+  <section class="skills" id="skills">
+    <h2 class="section-title">My Skills</h2>
+    <div class="skills-list">
+
+      <div class="skill">
+        <div class="skill-head"><span>HTML</span><span>85%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="85%"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-head"><span>CSS</span><span>80%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="80%"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-head"><span>JavaScript</span><span>60%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="60%"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-head"><span>Python</span><span>75%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="75%"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-head"><span>R Programming</span><span>45%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="45%"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-head"><span>C and C++</span><span>70%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="70%"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-head"><span>Data Structures</span><span>65%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="65%"></div></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATIONS ===== -->
+
+<section class="certifications reveal" id="certifications">
+
+    <h2 class="section-title">Certifications</h2>
+
+    <p class="certifications-intro">
+        These certifications reflect my commitment to continuously learning and improving my skills in Artificial Intelligence, Machine Learning, Web Development, Data Analytics, and related technologies.
+    </p>
+
+    <div class="certifications-grid">
+
+        <!-- Certificate 1 -->
+        <div class="certificate-card">
+            <img src="images/tinkpart.jpeg"
+                 alt="Certificate 1"
+                 class="certificate-image">
+
+            <div class="certificate-content">
+                <h3>Certificate of Participation – Tink Her Hack 4.0 Hackathon</h3>
+                <p>Issued by Google Developer Groups On Campus, Bharata Mata College (Autonomous), Thrikkakara, organized by GDGoC and the Department of Computer Science (Aided) in collaboration with TinkerHub.</p>
+
+                <a href="images/tinkfirst.jpeg"
+                   target="_blank"
+                   class="btn btn-outline">
+                    <i class="fa-solid fa-up-right-from-square"></i>
+                    View Certificate
+                </a>
+            </div>
+        </div>
+
+        <!-- Certificate 2 -->
+        <div class="certificate-card">
+            <img src="images/tinkfirst.jpeg"
+                 alt="Certificate 2"
+                 class="certificate-image">
+
+            <div class="certificate-content">
+                <h3>Certificate for Submitting the Top Project – Tink Her Hack 4.0</h3>
+                <p>Issued by TinkerHub Foundation, supported by Kerala Startup Mission (KSUM), Innovation and Entrepreneurship Development Centre (IEDC), and WE Kerala Startup & Alumni Group.</p>
+
+                <a href="images/tinkfirst.jpeg"
+                   target="_blank"
+                   class="btn btn-outline">
+                    <i class="fa-solid fa-up-right-from-square"></i>
+                    View Certificate
+                </a>
+            </div>
+        </div>
+
+        <!-- Certificate 3 -->
+        <div class="certificate-card">
+            <img src="images/pbi.jpeg"
+                 alt="Certificate 3"
+                 class="certificate-image">
+
+            <div class="certificate-content">
+                <h3>Certificate of Course Completion – 30-Hour Power BI Value Added Course</h3>
+                <p>Issued by CRBC Certification, for successful completion of the course conducted by COZMEK Private Limited.</p>
+
+                <a href="images/pbi.jpeg"
+                   target="_blank"
+                   class="btn btn-outline">
+                    <i class="fa-solid fa-up-right-from-square"></i>
+                    View Certificate
+                </a>
+            </div>
+        </div>
+
+        <!-- Certificate 4 -->
+        <div class="certificate-card">
+            <img src="images/dept.jpeg"
+                 alt="Certificate 4"
+                 class="certificate-image">
+
+            <div class="certificate-content">
+                <h3>Certificate of Appreciation – Outstanding Performance, Dedication, and Valuable Contributions (Academic Year 2025–2026)</h3>
+                <p>Issued by Department of Computer Science AI & ML (Aided), Bharata Mata College (Autonomous), Thrikkakara, in association with TECONIQ.</p>
+
+                <a href="images/dept.jpeg"
+                   target="_blank"
+                   class="btn btn-outline">
+                    <i class="fa-solid fa-up-right-from-square"></i>
+                    View Certificate
+                </a>
+            </div>
+        </div>
+
+        <!-- Certificate 5 -->
+        <div class="certificate-card">
+            <img src="images/cloud.jpeg"
+                 alt="Certificate 5"
+                 class="certificate-image">
+
+            <div class="certificate-content">
+                <h3>Certificate of Completion – Google Cloud Study Jams (Google Cloud Computing Fundamentals & Generative AI)</h3>
+                <p>Issued by Google Developer Groups On Campus (GDGoC), Bharata Mata College (Autonomous), Thrikkakara.</p>
+
+                <a href="images/cloud.jpeg"
+                   target="_blank"
+                   class="btn btn-outline">
+                    <i class="fa-solid fa-up-right-from-square"></i>
+                    View Certificate
+                </a>
+            </div>
+        </div>
+
+        <!-- Certificate 6 -->
+        <div class="certificate-card">
+            <img src="images/python.png"
+                 alt="Certificate 6"
+                 class="certificate-image">
+
+            <div class="certificate-content">
+                <h3>Certificate of Completion – Python Using AI Workshop</h3>
+                <p>Issued by AI For Techies</p>
+
+                <a href="images/python.png"
+                   target="_blank"
+                   class="btn btn-outline">
+                    <i class="fa-solid fa-up-right-from-square"></i>
+                    View Certificate
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+  <!-- ===== PROJECTS (Feature 10 — filterable) ===== -->
+
+<section class="projects" id="projects">
+
+    <h2 class="section-title">
+        Projects
+    </h2>
+
+    <p class="projects-intro">
+        A selection of projects that showcase my learning journey, technical skills, and passion for building practical solutions using AI, Web Development, and Data Analytics.
+    </p>
+
+    <div class="featured-project">
+
+    <div class="featured-image">
+        <img src="images/safebeacon.jpeg"
+             alt="SafeBeacon Project">
+    </div>
+
+    <div class="featured-content">
+
+        <span class="featured-tag">
+            ⭐ Featured Project
+        </span>
+
+        <h3>
+            SafeBeacon
+            <span class="award-badge">
+        🏆 Hackathon Winner
+    </span>
+        </h3>
+
+        <p class="featured-subtitle">
+            Women's Safety Mobile Application
+        </p>
+
+        <p>
+            SafeBeacon is a cross-platform mobile safety application developed to enhance personal security using real-time GPS tracking, one-touch SOS alerts, emergency contact notifications, and continuous live location sharing.
+        </p>
+
+        <div class="project-stack">
+            <span>React Native</span>
+            <span>Expo</span>
+            <span>TypeScript</span>
+            <span>Firebase</span>
+        </div>
+
+        <div class="featured-buttons">
+
+            <a class="btn disabled-btn" aria-disabled="true" tabindex="-1">
+                Demo Coming Soon
+            </a>
+
+            <a class="btn btn-outline disabled-btn" aria-disabled="true" tabindex="-1">
+                GitHub Coming Soon
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+    <!-- Continue with your existing filter buttons -->
+
+    <div class="filter-buttons">
+    <button class="filter-btn active" data-filter="all">All</button>
+
+    <button class="filter-btn" data-filter="ai">
+        AI / ML
+    </button>
+
+    <button class="filter-btn" data-filter="web">
+        Web
+    </button>
+
+    <button class="filter-btn" data-filter="analytics">
+        Data Analytics
+    </button>
+</div>
+
+    <div class="projects-grid">
+
+      <article class="project-card" data-category="web">
+
+    <img src="images/portfolio.jpeg"
+         alt="Personal Portfolio Website">
+
+    <div class="project-info">
+
+        <h3>
+<i class="fa-solid fa-laptop-code"></i>
+Personal Portfolio
+</h3>
+
+        <p>
+            Developed a modern, responsive personal portfolio website using HTML, CSS, and JavaScript to showcase my projects, technical skills, certifications, and achievements through an interactive and user-friendly experience.
+        </p>
+
+        <div class="project-tech">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+        </div>
+
+        <div class="project-buttons">
+
+    <a class="btn disabled-btn"
+   aria-disabled="true"
+   tabindex="-1">
+        Demo Coming Soon
+    </a>
+
+    <a class="btn btn-outline disabled-btn" aria-disabled="true" tabindex="-1">
+        GitHub Coming Soon
+    </a>
+
+</div>
+
+</div>
+
+</article>
+
+      <article class="project-card" data-category="web">
+        <img src="images/safebeacon.jpeg"
+     alt="SafeBeacon Mobile App">
+        <div class="project-info">
+          <h3>
+<i class="fa-solid fa-shield-heart"></i>
+SafeBeacon - Mobile Safety Application
+</h3>
+         <p>
+Developed a women's safety mobile application featuring real-time GPS tracking, one-touch SOS alerts, emergency contact notifications, and live location sharing for enhanced personal security.
+</p>
+
+<div class="project-tech">
+
+    <span>React Native</span>
+
+    <span>Expo</span>
+
+    <span>TypeScript</span>
+
+    <span>Firebase</span>
+
+</div>
+
+<div class="project-buttons">
+
+   <a class="btn disabled-btn"
+   aria-disabled="true"
+   tabindex="-1">
+    <i class="fa-solid fa-hourglass-half"></i> Demo Coming Soon
+</a>
+
+<a class="btn btn-outline disabled-btn" aria-disabled="true" tabindex="-1">
+    <i class="fa-brands fa-github"></i> GitHub Coming Soon
+</a>
+</div>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="ai">
+        <img src="images/repurpose.jpeg"
+     alt="Repurpose AI Application">
+        <div class="project-info">
+
+<h3>
+<i class="fa-solid fa-wand-magic-sparkles"></i>
+Repurpose — AI Content Repurposing App
+</h3>
+
+          <p>Built an AI-powered application that transforms long-form content into platform-specific posts for LinkedIn, X, and newsletters using prompt engineering and Large Language Models.</p>
+         
+         <div class="project-tech">
+
+    <span>Python</span>
+
+    <span>LLMs</span>
+
+    <span>Prompt Engineering</span>
+
+    <span>AI</span>
+
+</div>
+
+          <div class="project-buttons">
+
+    <a class="btn disabled-btn"
+   aria-disabled="true"
+   tabindex="-1">
+    <i class="fa-solid fa-hourglass-half"></i> Demo Coming Soon
+</a>
+
+<a class="btn btn-outline disabled-btn" aria-disabled="true" tabindex="-1">
+    <i class="fa-brands fa-github"></i> GitHub Coming Soon
+</a>
+
+</div>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="analytics">
+        <img src="images/flipkart.jpeg"
+     alt="E-Commerce Sales Dashboard">
+        <div class="project-info">
+          
+<h3>
+<i class="fa-solid fa-chart-column"></i>
+E-Commerce Sales Dashboard
+</h3>
+
+          <p>Designed an interactive Power BI dashboard to analyze sales performance, customer purchasing behavior, payment methods, and category-wise product distribution.</p>
+          
+          <div class="project-tech">
+
+    <span>Power BI</span>
+
+    <span>DAX</span>
+
+    <span>Excel</span>
+
+</div>
+          
+         <div class="project-buttons">
+    <a class="btn btn-outline">
+        Dashboard Preview
+    </a>
+
+    <a class="btn btn-outline disabled-btn">
+        GitHub Coming Soon
+    </a>
+</div>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="analytics">
+       <img src="images/hr.jpeg"
+     alt="HR Analytics Dashboard">
+        <div class="project-info">
+        
+          <h3>
+<i class="fa-solid fa-users"></i>
+HR Analytics Dashboard
+</h3>
+          <p>Designed an HR Analytics dashboard to visualize employee demographics, department-wise workforce distribution, salary trends, and organizational insights using Power BI.</p>
+          
+          <div class="project-tech">
+
+    <span>Power BI</span>
+
+    <span>HR Analytics</span>
+
+    <span>Data Visualization</span>
+
+</div>
+          
+    <div class="project-buttons">
+    <a class="btn btn-outline">
+        Dashboard Preview
+    </a>
+
+    <a class="btn btn-outline disabled-btn">
+        GitHub Coming Soon
+    </a>
+</div>
+     
+        </div>
+      </article>
+
+      <article class="project-card" data-category="all">
+       <img src="images/comingsoon.jpg" alt="Coming Soon Project">
+        <div class="project-info">
+          <h3>
+    <i class="fa-solid fa-code"></i>
+    More Projects Coming
+</h3>
+
+<p>
+I'm currently building more AI, Machine Learning, Full Stack, and Data Analytics projects that will be added here soon.
+</p>
+         
+         <div class="project-tech">
+
+    <span>AI</span>
+
+    <span>Web</span>
+
+    <span>ML</span>
+
+</div>
+         
+          <div class="project-buttons">
+
+    <a class="btn disabled-btn"
+   aria-disabled="true"
+   tabindex="-1">
+    <i class="fa-solid fa-hourglass-half"></i>
+    Demo Coming Soon
+</a>
+
+<a class="btn btn-outline disabled-btn" aria-disabled="true" tabindex="-1">
+    <i class="fa-brands fa-github"></i>
+    GitHub Coming Soon
+</a>
+
+</div>
+        </div>
+      </article>
+
+    </div>
+
+<div class="projects-footer">
+
+    <h3>
+        More exciting projects are on the way.
+    </h3>
+
+    <p>
+       I’m constantly exploring new tools and technologies, learning as I build real-world projects in AI, Machine Learning, Web Development, and Data Analytics.
+    </p>
+
+    <a href="#contact" class="btn">
+        Let's Work Together
+    </a>
+
+</div>
+
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+
+<section class="contact" id="contact">
+
+    <h2 class="section-title">
+        Get In Touch
+    </h2>
+
+    <p class="contact-intro">
+        I'm currently exploring opportunities in AI, Machine Learning, Web Development, and Data Analytics. Whether you have an internship, collaboration, freelance project, or simply want to connect, I'd be happy to hear from you.
+    </p>
+
+    <div class="contact-container">
+
+        <!-- Contact Information -->
+
+        <div class="contact-info">
+
+            <div class="contact-item">
+                <i class="fa-solid fa-envelope"></i>
+                <a href="mailto:fadiyaazeez7@gmail.com">
+                    fadiyaazeez7@gmail.com
+                </a>
+            </div>
+
+            <div class="contact-item">
+                <i class="fa-brands fa-linkedin"></i>
+                <a href="https://linkedin.com/in/fadiya-azeez"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    linkedin.com/in/fadiya-azeez
+                </a>
+            </div>
+
+            <div class="contact-item">
+                <i class="fa-brands fa-github"></i>
+                <a href="https://github.com/fadiyaazeez3"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    github.com/fadiyaazeez3
+                </a>
+            </div>
+
+            <div class="contact-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Kerala, India</span>
+            </div>
+
+            <!-- Optional: Add your resume file later -->
+            <!--
+            <a href="resume.pdf" class="btn" download>
+                <i class="fa-solid fa-download"></i>
+                Download Resume
+            </a>
+            -->
+
+        </div>
+
+        <!-- Contact Form -->
+
+        <form class="contact-form"
+              action="https://formspree.io/f/xvzeveaa"
+              method="POST">
+
+            <input
+                type="text"
+                name="name"
+                placeholder="Your Name"
+                autocomplete="name"
+                required>
+
+            <input
+                type="email"
+                name="email"
+                placeholder="Your Email"
+                autocomplete="email"
+                required>
+
+            <input
+                type="text"
+                name="subject"
+                placeholder="Subject"
+                required>
+
+            <textarea
+                name="message"
+                rows="6"
+                placeholder="Your Message"
+                required></textarea>
+
+            <button type="submit" class="btn">
+                <i class="fa-solid fa-paper-plane"></i>
+                Send Message
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- ===== FOOTER ===== -->
+
+<footer class="footer">
+
+    <div class="social-links">
+
+        <a href="https://github.com/fadiyaazeez3"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+        </a>
+
+        <a href="https://linkedin.com/in/fadiya-azeez"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin"></i>
+        </a>
+
+        <a href="mailto:fadiyaazeez7@gmail.com"
+           aria-label="Email">
+            <i class="fa-solid fa-envelope"></i>
+        </a>
+
+    </div>
+
+    <p>&copy; 2026 Fadiya Azeez. All rights reserved.</p>
+
+</footer>
+
+<!-- ===== BACK TO TOP ===== -->
+
+<button class="back-to-top"
+        id="backToTop"
+        aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
